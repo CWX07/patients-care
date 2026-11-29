@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Good Practice List for Patient Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="band">
+      <div class="wrap">
+        <div class="mark">
+          <div class="cross" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path fill="#c8102e" d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z" />
+            </svg>
+          </div>
+          <h1>Good Practice List for Patient Care</h1>
+        </div>
+        <div class="count" id="count">10 practices</div>
+      </div>
+    </header>
+
+    <main class="band">
+      <div class="wrap">
+        <label class="search" for="q">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-4-4" />
+          </svg>
+          <input
+            id="q"
+            type="search"
+            placeholder="Search the list"
+            autocomplete="off"
+            aria-label="Search the list"
+          />
+        </label>
+        <div class="grid" id="grid"></div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
