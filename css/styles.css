@@ -214,6 +214,7 @@ mark {
   background: rgba(0, 0, 0, 0.18);
   padding: 6px 14px;
   border-radius: 999px;
+  margin-bottom: 10px;
 }
 .back:hover {
   background: rgba(0, 0, 0, 0.3);
