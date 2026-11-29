@@ -1,0 +1,53 @@
+{
+  "topics": [
+    {
+      "id": "patient-care",
+      "title": "Patient Care",
+      "heading": "Good Practice List for Patient Care",
+      "summary": "Good practices for A&E staff on patient flow, communication, handover, teamwork, training and emotional support.",
+      "itemLabel": "practices",
+      "items": [
+        {
+          "title": "Fast-track systems",
+          "body": "<p>Create a separate, rapid pathway for patients with minor ailments. This prevents them from bottlenecking the main ED and allows critical cases to be seen more quickly.</p>"
+        },
+        {
+          "title": "Patient communication",
+          "body": "<p>Communicate proactively with patients and families to provide updates on wait times, investigative procedures, and possible outcomes. Setting realistic expectations can significantly reduce frustration</p>"
+        },
+        {
+          "title": "Feedback analysis",
+          "body": "<p>Actively collect and analyze patient feedback to identify areas for service improvement. An effective complaint management system is also vital.</p>"
+        },
+        {
+          "title": "Resource and Time Management",
+          "body": "<p>Practice: Balance workload by recognizing bottlenecks using protocols for common presentations, and delegating appropriately. Efficient use of resources reduces waiting times and overcrowding without compromising care quality.</p>"
+        },
+        {
+          "title": "Safe Handover and Disposition",
+          "body": "<p>Ensure thorough and structured handover during shift changes or patient transfers (to ICU, ward). Incomplete handovers are a common source of medical errors, structured approaches maintain continuity and safety.</p>"
+        },
+        {
+          "title": "Teamwork and Leadership Practice",
+          "body": "<p>Promote a culture of mutual respect, defined roles, and effective team leadership, especially during resuscitations. Efficient teamwork improves coordination and response times, reducing clinical errors in high-stress situations.</p>"
+        },
+        {
+          "title": "Staff Education and Training",
+          "body": "<ul><li><strong>Simulation Training:</strong> Regular simulation-based training on both technical skills and communication skills can improve team cohesion and response time, especially in critical situations.</li><li><strong>Burnout Prevention:</strong> Emergency department workers are often at risk for burnout. Offering stress-management programs, adequate rest periods, and debriefings after high-stress cases can improve staff morale, which directly influences patient care.</li></ul>"
+        },
+        {
+          "title": "Overcoming language barrier issue",
+          "body": "<p>Our A&amp;E often receives foreigners from multiple nationalities as our patients. These foreign patients tend to have difficulty explaining their medical condition(s) due to language barrier. Hence, A&amp;E staff should take proactive steps in making sure that all medical information required for the purpose of treatment and management of the patient can be obtained. Firstly, A&amp;E staff can approach the International Patient Centre and request for a translator. Besides that, A&amp;E staff can also use translation apps such as Google Translate if no translator is available at that point of time.</p>"
+        },
+        {
+          "title": "Providing emotional support",
+          "body": "<p>A&amp;E staff should be able to provide some sort of emotional support as an assurance to patients.</p><p>Patients who came to A&amp;E are either in pain or might be receiving unexpected news on their medical conditions. Showing some sympathy or empathy to patients will make them feel safer and reassured.</p>"
+        },
+        {
+          "title": "Building trust between staff and patient",
+          "body": "<p>Introduce yourself and maintain eye contact when talking to patients. Listen actively to their concerns and communicate with respect and proper tone.</p>"
+        }
+      ]
+    }
+  ]
+}
