@@ -199,29 +199,28 @@ mark {
   text-decoration: underline;
   cursor: pointer;
 }
-/* Back link in the header of topic pages */
-/* own full-width row above the title in the header's flex layout */
+/* Back link on topic pages */
 .crumbs {
-  flex-basis: 100%;
-  margin-bottom: -4px;
+  margin-bottom: 14px;
 }
 .back {
   display: inline-block;
-  color: #fff;
+  color: var(--red);
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
-  background: rgba(0, 0, 0, 0.18);
-  padding: 6px 14px;
-  border-radius: 999px;
-  margin-bottom: 10px;
+  padding: 4px 0;
 }
 .back:hover {
-  background: rgba(0, 0, 0, 0.3);
+  text-decoration: underline;
 }
 .back:focus-visible {
-  outline: 3px solid #fff;
+  outline: 3px solid var(--blue);
   outline-offset: 2px;
+  border-radius: 3px;
+}
+.mobile-back {
+  display: none;
 }
 /* Home page */
 .intro {
@@ -269,6 +268,29 @@ mark {
   }
   .card .body {
     grid-column: 1/-1;
+  }
+  body:has(.mobile-back) {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  }
+  .mobile-back {
+    display: block;
+    position: fixed;
+    z-index: 10;
+    left: max(16px, env(safe-area-inset-left, 0px));
+    right: max(16px, env(safe-area-inset-right, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    padding: 12px 18px;
+    border-radius: 12px;
+    background: var(--red);
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22);
+  }
+  .mobile-back:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
   }
 }
 @media (prefers-reduced-motion: no-preference) {

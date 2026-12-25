@@ -2,7 +2,6 @@
   "topics": [
     {
       "id": "patient-care",
-      "title": "Patient Care",
       "heading": "Good Practice List for Patient Care",
       "summary": "Good practices for A&E staff on patient flow, communication, handover, teamwork, training and emotional support.",
       "itemLabel": "practices",
@@ -46,6 +45,58 @@
         {
           "title": "Building trust between staff and patient",
           "body": "<p>Introduce yourself and maintain eye contact when talking to patients. Listen actively to their concerns and communicate with respect and proper tone.</p>"
+        }
+      ]
+    },
+    {
+      "id": "infection-control",
+      "heading": "Good Practice List for Infection Control",
+      "summary": "MRSA screening, hand hygiene, isolation rooms, waste segregation and notification flow.",
+      "itemLabel": "sections",
+      "items": [
+        {
+          "title": "MRSA",
+          "body": "<ul><li>Admission from other hospital with history of admission more than 48 hours and within 3 months</li><li>Nursing home or infant from confinement center with symptom of fever</li><li>Swab taken from both nasal, CBD, open wound, devices, infection case</li></ul>"
+        },
+        {
+          "title": "Hand Hygiene",
+          "body": "<ul><li>Hand washing (40-60 seconds)</li><li>Hand rub (20-30 seconds)</li><li>5 movement</li></ul>"
+        },
+        {
+          "title": "Isolation Room",
+          "body": "<ul><li>Daily checking of isolation room temperature (Normal: -2.5Pa and above) (Abnormal: -2.4, -2.3, -2.2 etc)</li><li>If abnormal reading found, to check the doors of the isolation room and ensure properly shut and wait. If persistent abnormal reading, to inform Building Services immediately by raising CMMS and document.</li></ul>"
+        },
+        {
+          "title": "Waste Segregation",
+          "body": "<ul><li>Only syringe contaminated with blood or body fluid should be discarded in the clinical waste bin.</li><li>Syringe attached with needle to be discarded into sharp bin</li><li>IV PCM bottle spiked with drip tubing to be discarded into sharp bin. Do not disconnect the tubing or attempt to cut the spike.</li></ul>"
+        },
+        {
+          "title": "Notification Flow",
+          "body": "<ul><li>Should submit all notification forms to MRD each shift except for Saturday, Sunday and public holidays.</li><li>To inform DNA on notification forms requiring 24 hours notification time frame on weekends and public holidays.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "green-zone",
+      "heading": "Good Practice List for Green Zone",
+      "summary": "Patient safety, care and comfort, teamwork and patient experience in the Green Zone.",
+      "itemLabel": "sections",
+      "items": [
+        {
+          "title": "Patient Safety",
+          "body": "<ul><li>Verify patient identity using 2 identifiers</li><li>Immediately report any changes in the patient’s condition to the nurses or medical officer.</li><li>Assist patients safely during transfers</li></ul>"
+        },
+        {
+          "title": "Patient care and comfort",
+          "body": "<ul><li>Greet patients with a friendly smile</li><li>Assist patients by opening the consultation room door when they are entering or exiting after their medical consultation</li><li>Provide updates to patients experiencing long waiting time</li><li>Inform patient that investigation reports may take approximately 1-2 hours</li></ul>"
+        },
+        {
+          "title": "Teamwork and Communication",
+          "body": "<ul><li>Maintain good communication between HCA, SN and MO</li><li>Provide clear and accurate handover</li><li>Assist colleagues during busy periods</li></ul>"
+        },
+        {
+          "title": "Patients Experience",
+          "body": "<ul><li>Maintain a polite and professional attitude with patients</li><li>Explain directions clearly to patients and family members</li><li>Treat every patient with kindness and respect</li></ul>"
         }
       ]
     }

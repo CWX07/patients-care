@@ -33,8 +33,8 @@ async function init() {
 
   const items = topic.items.map((it, i) => ({ ...it, n: i + 1 }));
   const label = topic.itemLabel || "items";
-  document.title = topic.heading || topic.title;
-  $("title").textContent = topic.heading || topic.title;
+  document.title = topic.heading;
+  $("title").textContent = topic.heading;
 
   function render() {
     const term = q.value.trim();
