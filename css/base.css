@@ -1,0 +1,93 @@
+/* Base: colours, page layout and the red header. Used by every page. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #0f1216);
+  --ink: light-dark(#121820, #eef1f4);
+  --soft: light-dark(#5a6470, #a7b0ba);
+  --line: light-dark(#dfe3e8, #2a3038);
+  --red: #c8102e;
+  --blue: light-dark(#0b5ab0, #7fb4ff);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-padding-top: 24px;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.6 "Public Sans",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  overflow-x: clip;
+}
+
+/* Page layout */
+.band {
+  padding-block: clamp(22px, 2vw, 44px);
+  padding-left: max(5vw, 16px, env(safe-area-inset-left, 0px));
+  padding-right: max(5vw, 16px, env(safe-area-inset-right, 0px));
+}
+.wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  background: var(--red);
+  color: #fff;
+}
+header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+.mark {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.cross {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  background: #fff;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+.cross svg {
+  width: 34px;
+  height: 34px;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(28px, 4.4vw, 46px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+.count {
+  font-size: 15px;
+  white-space: nowrap;
+  background: rgba(0, 0, 0, 0.18);
+  padding: 8px 14px;
+  border-radius: 999px;
+}

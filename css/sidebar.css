@@ -1,0 +1,120 @@
+/* Topic sidebar: fixed on wide screens, slide-in drawer below 1000px */
+.sidebar {
+  position: fixed;
+  z-index: 30;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 260px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 12px 16px;
+  background: var(--bg);
+  border-right: 1px solid var(--line);
+}
+.sidebar-top {
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  padding: 16px 0 10px;
+}
+.sidebar input {
+  width: 100%;
+  font: inherit;
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+}
+.sidebar h2 {
+  margin: 18px 12px 6px;
+  font-size: 14px;
+  color: var(--soft);
+}
+.sidebar p {
+  margin: 8px 12px;
+  color: var(--soft);
+}
+.side-link {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 2px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.side-link:hover {
+  background: var(--line);
+}
+.side-link[aria-current="page"] {
+  background: var(--red);
+  color: #fff;
+}
+.side-link:focus-visible,
+.sidebar input:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 1px;
+}
+.nav-toggle,
+.scrim {
+  display: none;
+}
+@media (min-width: 1000px) {
+  body.has-nav {
+    padding-left: 260px;
+  }
+}
+@media (max-width: 999px) {
+  body.has-nav {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  }
+  .sidebar {
+    width: min(300px, 85vw);
+    visibility: hidden;
+    transform: translateX(-100%);
+    padding-bottom: 90px;
+  }
+  .nav-open .sidebar {
+    visibility: visible;
+    transform: none;
+  }
+  .nav-open {
+    overflow: hidden;
+  }
+  .nav-open .scrim {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    background: rgb(0 0 0 / 0.5);
+  }
+  .nav-toggle {
+    display: block;
+    position: fixed;
+    z-index: 40;
+    left: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    min-height: 48px;
+    padding: 0 20px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    background: var(--red);
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 999px;
+    box-shadow: 0 4px 14px rgb(0 0 0 / 0.35);
+  }
+}
+@media (max-width: 999px) and (prefers-reduced-motion: no-preference) {
+  .sidebar {
+    transition:
+      transform 0.25s,
+      visibility 0.25s;
+  }
+}
