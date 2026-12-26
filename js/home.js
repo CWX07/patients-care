@@ -8,10 +8,10 @@ try {
   count.textContent = `${topics.length} topic${topics.length === 1 ? "" : "s"}`;
   grid.innerHTML = topics
     .map(
-  (t) => `<a class="card topic" href="topic.html?id=${encodeURIComponent(t.id)}">
-  <h2>${escHtml(t.heading)}</h2>
+      (t) => `<a class="card topic" href="topic.html?id=${encodeURIComponent(t.id)}">
+  <h2>${escHtml(t.title)}</h2>
   <p>${escHtml(t.summary || "")}</p>
-  <span class="meta">${t.items.length} ${escHtml(t.itemLabel || "items")} →</span>
+  <span class="meta">${t.items.length} practices →</span>
 </a>`,
     )
     .join("");

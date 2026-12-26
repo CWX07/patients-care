@@ -2,6 +2,7 @@
   "topics": [
     {
       "id": "patient-care",
+      "title": "Patient Care",
       "heading": "Good Practice List for Patient Care",
       "summary": "Good practices for A&E staff on patient flow, communication, handover, teamwork, training and emotional support.",
       "itemLabel": "practices",
@@ -50,6 +51,7 @@
     },
     {
       "id": "infection-control",
+      "title": "Infection Control",
       "heading": "Good Practice List for Infection Control",
       "summary": "MRSA screening, hand hygiene, isolation rooms, waste segregation and notification flow.",
       "itemLabel": "sections",
@@ -78,6 +80,7 @@
     },
     {
       "id": "green-zone",
+      "title": "Green Zone",
       "heading": "Good Practice List for Green Zone",
       "summary": "Patient safety, care and comfort, teamwork and patient experience in the Green Zone.",
       "itemLabel": "sections",
@@ -97,6 +100,265 @@
         {
           "title": "Patients Experience",
           "body": "<ul><li>Maintain a polite and professional attitude with patients</li><li>Explain directions clearly to patients and family members</li><li>Treat every patient with kindness and respect</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "immobilisation",
+      "title": "Collar, Binder and Splints",
+      "heading": "Cervical Collar, Pelvic Binder and Splints",
+      "summary": "Step-by-step application of the traction splint, pelvic binder and cervical collar, with videos.",
+      "itemLabel": "steps",
+      "sections": [
+        {
+          "id": "traction",
+          "title": "Application of Traction Splint",
+          "video": "https://www.youtube.com/watch?v=AKc9-XFqhRI"
+        },
+        {
+          "id": "pelvic",
+          "title": "Application of Pelvic Binder",
+          "video": "https://www.youtube.com/watch?v=AKc9-XFqhRI"
+        },
+        {
+          "id": "collar",
+          "title": "Application of Cervical Collar",
+          "video": "https://www.youtube.com/watch?v=NsyIir3IIRk&t=4s"
+        }
+      ],
+      "items": [
+        {
+          "section": "traction",
+          "n": "1",
+          "title": "",
+          "body": "<p>Upon recognizing the injury, Rescuer One should stabilize the leg in the position found.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "2",
+          "title": "",
+          "body": "<p>Rescuer Two will then expose the injured leg. Assess neurological function distal to injury site. Assess circulatory function distal to injury site.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "3",
+          "title": "",
+          "body": "<p>Rescuer Two should prepare a traction splint. Position splint against uninjured leg. Place the ischial pad against the iliac crest. Adjust splint to length, extending the splint so that the bend is even with the heel of the foot. Tighten locking collars. Open and position the Velcro straps along the splint. Release the ratchet, extending the entire length of the traction strap. Place the splint next to the injured leg.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "4",
+          "title": "",
+          "body": "<p>Rescuer Two should apply the ankle hitch to the patient.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "5",
+          "title": "",
+          "body": "<p>Rescuer Two should apply gentle but firm traction.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "6",
+          "title": "",
+          "body": "<p>Rescuer One will now move the splint into position. A. The splint should be firmly seated against the ischial tuberosity.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "7",
+          "title": "",
+          "body": "<p>Rescuer One secures the pubic strap. The strap is brought over the groin and high over the thigh and secured.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "8",
+          "title": "",
+          "body": "<p>Rescuer One attaches the ankle hitch to the traction strap.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "9",
+          "title": "",
+          "body": "<p>The traction strap is taken in, applying mechanical traction until the pain and muscle spasms are relieved. Maintain manual traction until the mechanical traction takes over. Traction can be stopped when the injured leg is approximately the same length as the uninjured leg.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "10",
+          "title": "",
+          "body": "<p>Secure the remaining Velcro straps around the leg.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "11",
+          "title": "",
+          "body": "<p>Reevaluate all of the straps. When the splint is properly applied, the patient’s foot should be upright.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "12",
+          "title": "",
+          "body": "<p>Reassess circulatory and neurological function distal to injury site. Compare these to original findings and note any changes.</p>",
+          "images": []
+        },
+        {
+          "section": "traction",
+          "n": "13",
+          "title": "",
+          "body": "<p>Transport patients on a firm surface, such as a long spine board, so that the splint is supported.</p>",
+          "images": []
+        },
+        {
+          "section": "pelvic",
+          "n": "1",
+          "title": "",
+          "body": "<ul><li>Ensure patient is lying supine</li><li>The pelvis must be stabilised manually by a provider before the binder application</li><li>Fold the pelvic binder belt into two halves.</li><li>Place the folded end of the belt at the level of the greater trochanter of the femur</li></ul>",
+          "images": [
+            {
+              "src": "images/pelvic-a1.png",
+              "alt": "Pelvic binder application, step 1"
+            }
+          ]
+        },
+        {
+          "section": "pelvic",
+          "n": "2–3",
+          "title": "",
+          "body": "<p><strong>Step 2</strong></p><ul><li>Prepare the pelvic binder so that the width of the belt would cover the patient’s greater trochanter and symphysis pubis region adequately.</li></ul><p><strong>Step 3</strong></p><ul><li>Place the folded pelvic binder belt at one side of the patient at the level of femoral greater trochanter</li></ul>",
+          "images": [
+            {
+              "src": "images/pelvic-a2.png",
+              "alt": "Pelvic binder application, step 2–3"
+            }
+          ]
+        },
+        {
+          "section": "pelvic",
+          "n": "4",
+          "title": "",
+          "body": "<ul><li>Perform a controlled “tilt” just enough to pass the pelvic binder belt underneath the patient to reach the midline. Then repeat the “tilt” over the other side just enough to retrieve the folded belt.</li></ul>",
+          "images": [
+            {
+              "src": "images/pelvic-a3.png",
+              "alt": "Pelvic binder application, step 4, picture 1"
+            },
+            {
+              "src": "images/pelvic-b1.png",
+              "alt": "Pelvic binder application, step 4, picture 2"
+            },
+            {
+              "src": "images/pelvic-b2.png",
+              "alt": "Pelvic binder application, step 4, picture 3"
+            },
+            {
+              "src": "images/pelvic-b3.png",
+              "alt": "Pelvic binder application, step 4, picture 4"
+            }
+          ],
+          "sequence": true
+        },
+        {
+          "section": "pelvic",
+          "n": "5",
+          "title": "",
+          "body": "<ul><li>For commercial pelvic binder, tighten the binder as per manufacturer’s instruction.</li><li>A space/ gap of approximately 6 inches should be maintained over the centre of pubic symphysis.</li><li>In male patient, cover the external genitalia with gauze / gamgee before securing the Velcro tension straps of the pelvic binder</li><li>Slowly draw tension creating simultaneous, circumferential compression.</li><li>If bed sheet is used, tighten the sheet by providing circumferential stabilisation of the pelvis and secure the ends of the bedsheet using forceps/clips</li><li>Secure the ankles to minimize external rotation of the thighs.</li></ul>",
+          "images": [
+            {
+              "src": "images/pelvic-c1.png",
+              "alt": "Pelvic binder application, step 5, picture 1"
+            },
+            {
+              "src": "images/pelvic-c2.png",
+              "alt": "Pelvic binder application, step 5, picture 2"
+            },
+            {
+              "src": "images/pelvic-c3.png",
+              "alt": "Pelvic binder application, step 5, picture 3"
+            }
+          ],
+          "sequence": true
+        },
+        {
+          "section": "collar",
+          "n": "1",
+          "title": "",
+          "body": "<p>Measure the patient. Align the head to neutral position or “eyes forward” unless contraindicated.</p>",
+          "images": [
+            {
+              "src": "images/collar-1.png",
+              "alt": "Cervical collar application, step 1"
+            }
+          ]
+        },
+        {
+          "section": "collar",
+          "n": "2",
+          "title": "",
+          "body": "<p>Match the collar size to the patient’s neck</p>",
+          "images": [
+            {
+              "src": "images/collar-2.png",
+              "alt": "Cervical collar application, step 2"
+            }
+          ]
+        },
+        {
+          "section": "collar",
+          "n": "3",
+          "title": "",
+          "body": "<p>Adjust and lock the adjustable collar.</p>",
+          "images": [
+            {
+              "src": "images/collar-3.png",
+              "alt": "Cervical collar application, step 3"
+            }
+          ]
+        },
+        {
+          "section": "collar",
+          "n": "4",
+          "title": "",
+          "body": "<p>Apply the collar while maintaining a neutral head position.</p><p>Place the chin support under the chin. If a different size is needed, remove, resize and reapply the collar.</p>",
+          "images": [
+            {
+              "src": "images/collar-4.png",
+              "alt": "Cervical collar application, step 4"
+            }
+          ]
+        },
+        {
+          "section": "collar",
+          "n": "5",
+          "title": "",
+          "body": "<p>Pull the back of the collar snug while holding the front in place, and then fasten.</p>",
+          "images": [
+            {
+              "src": "images/collar-5.png",
+              "alt": "Cervical collar application, step 5"
+            }
+          ]
+        },
+        {
+          "section": "collar",
+          "n": "6",
+          "title": "",
+          "body": "<p>For supine patients, slide the rear panel behind the neck before placing the chin support.</p>",
+          "images": [
+            {
+              "src": "images/collar-6.png",
+              "alt": "Cervical collar application, step 6"
+            }
+          ]
         }
       ]
     }
