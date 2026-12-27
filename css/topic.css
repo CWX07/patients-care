@@ -235,3 +235,28 @@ mark {
     transition: none;
   }
 }
+
+/* Numbered lists and tables inside step cards */
+.card ol {
+  margin: 0;
+  padding-left: 22px;
+}
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.card th,
+.card td {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  vertical-align: top;
+  text-align: left;
+}
+
+/* Phones: give the title the full width, with the count underneath */
+@media (max-width: 600px) {
+  .topic-page .mark {
+    flex: 1 1 100%;
+  }
+}

@@ -361,6 +361,97 @@
           ]
         }
       ]
+    },
+    {
+      "id": "medication",
+      "title": "Medication Administration",
+      "heading": "Good Practice List for Medication Administration",
+      "summary": "Safe medication administration in the ED, and handling of DDA drugs.",
+      "itemLabel": "practices",
+      "sections": [
+        {
+          "id": "med",
+          "title": "Medication Administration"
+        },
+        {
+          "id": "dda",
+          "title": "DDA Drugs"
+        }
+      ],
+      "items": [
+        {
+          "section": "med",
+          "n": "1",
+          "title": "Follow the 10 rights of medication administration",
+          "body": "<ol><li>Right patient.</li><li>Right medication.</li><li>Right dose.</li><li>Right route.</li><li>Right time.</li><li>Right documentation.</li><li>Right reason.</li><li>Right assessment.</li><li>Right patient education.</li><li>Right evaluation/response.</li></ol>"
+        },
+        {
+          "section": "med",
+          "n": "2",
+          "title": "Good practices for ED nurses",
+          "body": "<table><thead><tr><th>Practice</th><th>Nursing action</th></tr></thead><tbody><tr><th scope=\"row\">Patient identification</th><td>Check two patient identifiers.</td></tr><tr><th scope=\"row\">Allergy assessment</th><td>Check medication allergies before administration.</td></tr><tr><th scope=\"row\">Medication checking</th><td>Check medication name, strength and expiry date.</td></tr><tr><th scope=\"row\">Dose calculation</th><td>Double-check high-alert medication calculations.</td></tr><tr><th scope=\"row\">Preparation</th><td>Prepare medication in a clean, designated area.</td></tr><tr><th scope=\"row\">Labelling</th><td>Label all prepared syringes and solutions.</td></tr><tr><th scope=\"row\">Administration</th><td>Follow the prescribed route and correct technique.</td></tr><tr><th scope=\"row\">Documentation</th><td>Record medication, dose, route and administration time.</td></tr><tr><th scope=\"row\">Monitoring</th><td>Monitor vital signs and adverse drug reactions.</td></tr><tr><th scope=\"row\">Handover</th><td>Communicate medications given during patient transfer.</td></tr></tbody></table>"
+        },
+        {
+          "section": "med",
+          "n": "3",
+          "title": "Infection prevention",
+          "body": "<ul><li>Perform hand hygiene before and after medication administration.</li><li>Use aseptic technique.</li><li>Use a new sterile needle and syringe for each patient.</li><li>Never reuse syringes or needles.</li><li>Disinfect vial access points.</li><li>Dispose of sharps immediately in an appropriate container.</li></ul>"
+        },
+        {
+          "section": "med",
+          "n": "4",
+          "title": "Prevent medication errors",
+          "body": "<ul><li>Avoid interruptions during medication preparation.</li><li>Clarify incomplete or unclear prescriptions.</li><li>Use standard medication concentrations where available.</li><li>Avoid unsafe abbreviations.</li><li>Report medication errors and near misses.</li><li>Never administer medication without appropriate authorization.</li></ul>"
+        },
+        {
+          "section": "med",
+          "n": "5",
+          "title": "Evaluation and monitoring",
+          "body": "<ul><li>Assess the patient’s condition before medication administration.</li><li>Monitor response after administration.</li><li>Observe for allergic reactions and side effects.</li><li>Escalate immediately if an adverse reaction occurs.</li></ul>"
+        },
+        {
+          "section": "dda",
+          "n": "1",
+          "title": "Storage and security",
+          "body": "<ul><li>Store dangerous drugs in locked cupboard.</li><li>Ensure access is restricted to authorised personnel.</li><li>Keep cupboard keys under the responsibility of Team Leader.</li><li>Ensure dangerous drugs are stored according to hospital policy.</li><li>Keep dangerous drugs separate from other medications.</li><li>Check cupboard security at every shift handover.</li></ul>"
+        },
+        {
+          "section": "dda",
+          "n": "2",
+          "title": "Dangerous drugs stock management",
+          "body": "<ul><li>Conduct daily stock balance checks.</li><li>Perform stock counts during every shift handover.</li><li>Ensure physical stock matches the DDA register book.</li><li>Check medication expiry dates regularly.</li><li>Apply FEFO (First Expiry, First Out).</li><li>Report discrepancies immediately to the person in charge.</li><li>Ensure replenishment is performed using approved procedures.</li></ul>"
+        },
+        {
+          "section": "dda",
+          "n": "3",
+          "title": "Prescription and administration",
+          "body": "<ul><li>Ensure a valid and authorised prescription is available.</li><li>Verify the correct patient using two identifiers.</li><li>Verify the drug name, strength and prescribed dose.</li><li>Ensure an independent double-check where required by policy.</li><li>Administer dangerous drugs only by authorised personnel.</li><li>Monitor the patient’s response after administration.</li><li>Monitor for adverse drug reactions, including respiratory depression.</li></ul>"
+        },
+        {
+          "section": "dda",
+          "n": "4",
+          "title": "Documentation and accountability",
+          "body": "<ul><li>Record every dangerous drug transaction immediately.</li><li>Document the date and time of administration.</li><li>Record the patient’s details as required by the DDA register book.</li><li>Record the drug name, strength and quantity administered.</li><li>Ensure the balance is updated after every transaction.</li><li>Obtain the required signatures from authorised staff.</li><li>Document any wastage according to hospital policy.</li><li>Ensure accurate documentation during shift handover.</li><li>Never make unauthorised amendments to DD records.</li></ul>"
+        },
+        {
+          "section": "dda",
+          "n": "5",
+          "title": "Wastage and disposal",
+          "body": "<ul><li>Document unused portions of dangerous drugs.</li><li>Ensure wastage is witnessed by an authorised staff member where required.</li><li>Dispose of residual drugs according to hospital policy.</li><li>Record the quantity wasted and obtain the required signatures.</li><li>Never discard dangerous drugs without proper documentation.</li></ul>"
+        },
+        {
+          "section": "dda",
+          "n": "6",
+          "title": "Shift handover",
+          "body": "<ul><li>Conduct physical DDA stock verification during every shift handover.</li><li>Ensure incoming and outgoing nurses verify the DDA balance.</li><li>Check DDA register entries for completeness.</li><li>Report any discrepancies before completing handover.</li><li>Ensure proper transfer of DD keys according to hospital policy.</li></ul>"
+        },
+        {
+          "section": "dda",
+          "n": "7",
+          "title": "Discrepancy and incident management",
+          "body": "<ul><li>Report missing or excess dangerous drugs immediately.</li><li>Do not attempt to conceal or independently correct discrepancies.</li><li>Inform the nurse in charge and relevant authorised personnel.</li><li>Document and report incidents according to hospital procedures.</li><li>Cooperate with investigations and audits.</li><li>Implement corrective and preventive actions.</li><li>Provide regular DDA management education to ED staff.</li></ul>"
+        }
+      ]
     }
   ]
 }

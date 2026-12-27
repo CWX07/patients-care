@@ -96,7 +96,7 @@ async function init() {
             .map((sec) => {
               const steps = list.filter((p) => p.section === sec.id);
               if (!steps.length) return "";
-              return `<section class="group" id="${sec.id}"><div class="group-head"><h2>${escHtml(sec.title)}</h2><a class="video" href="${escHtml(sec.video)}" target="_blank" rel="noopener">Watch video</a></div>${steps.map((p) => card(p, term)).join("")}</section>`;
+              return `<section class="group" id="${sec.id}"><div class="group-head"><h2>${escHtml(sec.title)}</h2>${sec.video ? `<a class="video" href="${escHtml(sec.video)}" target="_blank" rel="noopener">Watch video</a>` : ""}</div>${steps.map((p) => card(p, term)).join("")}</section>`;
             })
             .join("")
         : list.map((p) => card(p, term)).join("")
